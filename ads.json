@@ -96,5 +96,24 @@
     "mobileImage": "https://kozhushko8.github.io/AppsADS/img/plux/mb.jpg",
     "android": "https://play.google.com/store/apps/details?id=ks.plux.server",
     "platforms": ["Android"]
+  },
+  {
+    "bundle": "ks.telix.iptv",
+    "title": "Telix",
+    "description": {
+      "uk": "Зручний та функціональний IPTV & OTT-плеєр із редактором каналів, голосовим пошуком, підтримкою архівів, аудіодоріжок та субтитрів.",
+      "en": "A convenient and feature-rich IPTV & OTT player with a channel editor, voice search, and support for catch-up archives, multiple audio tracks, and subtitles.",
+      "de": "Ein benutzerfreundlicher und funktionsreicher IPTV- & OTT-Player mit Kanal-Editor, Sprachsuche sowie Unterstützung für Archive (Catch-up), Audiospuren und Untertitel.",
+      "fr": "Un lecteur IPTV et OTT pratique et complet avec éditeur de chaînes, recherche vocale et prise en charge des archives (catch-up), des pistes audio et des sous-titres.",
+      "es": "Un reproductor IPTV y OTT cómodo y funcional con editor de canales, búsqueda por voz y soporte para archivos (catch-up), pistas de audio y subtítulos.",
+      "pt": "Um reprodutor de IPTV e OTT prático e funcional com editor de canais, pesquisa por voz e suporte para arquivos (catch-up), faixas de áudio e legendas.",
+      "it": "Un player IPTV e OTT pratico e funzionale con editor di canali, ricerca vocale e supporto per archivi (catch-up), tracce audio e sottotitoli.",
+      "pl": "Wygodny i funkcjonalny odtwarzacz IPTV i OTT z edytorem kanałów, wyszukiwaniem głosowym oraz obsługą archiwów (catch-up), ścieżek dźwiękowych i napisów.",
+      "ru": "Удобный и функциональный IPTV и OTT-плеер с редактором каналов, голосовым поиском, поддержкой архивов, аудиодорожек и субтитров."
+    },
+    "tvImage": "https://kozhushko8.github.io/AppsADS/img/telix/tv.jpg",
+    "mobileImage": "https://kozhushko8.github.io/AppsADS/img/telix/mb.jpg",
+    "android": "https://play.google.com/store/apps/details?id=ks.telix.iptv",
+    "platforms": ["Android", "Android TV"]
   }
 ]
